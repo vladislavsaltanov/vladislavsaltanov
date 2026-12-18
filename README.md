@@ -12,7 +12,7 @@ https://github.com/vladislavsaltanov/OpenVJ
 
 Стек: C# (.NET 10, Avalonia), D3D12, SkiaSharp, ONNX Runtime (DirectML), WASAPI, MIDI.
 
-Движок реального времени для VJ-сетов: источники и эффекты собираются в граф из нод на GPU, параметры можно менять звуком, MIDI или LFO. Есть сегментация человека нейросетью RVM, хромакей, две деки с кроссфейдером и запись в MP4. Пока реализован только Windows MVP; macOS, Android-клиент и виртуальная камера не сделаны.
+Движок реального времени для VJ-сетов: источники и эффекты собираются в граф из нод на GPU, параметры можно менять звуком, MIDI или LFO. Есть сегментация человека нейросетью RVM, хромакей, две деки с кроссфейдером и запись в MP4. В движке 41 встроенный эффект и оператор, 17 типов сигнальных узлов и 8 банков сцен, есть MIDI Learn, Tap BPM и чистое окно вывода для OBS. Пока реализован только Windows MVP; macOS, Android-клиент и виртуальная камера не сделаны.
 
 ---
 
@@ -62,16 +62,7 @@ https://github.com/vladislavsaltanov/Paages
 
 ---
 
-**8. GraDule — расписание и баллы для студентов ЮФУ**
-https://github.com/vladislavsaltanov/GraDule
-
-Стек: Kotlin, Jetpack Compose, Material3, OkHttp.
-
-Неофициальное Android-приложение для студентов ЮФУ: расписание занятий и баллы БРС в одном месте. Расписание синхронизируется с сервером по выбранной группе, учитывает чётность недели и хранится локально в SQLite. MinSdk 31, интерфейс на Jetpack Compose.
-
----
-
-**9. Queuer — живая очередь в Telegram**
+**8. Queuer — живая очередь в Telegram**
 https://github.com/vladislavsaltanov/Queuer
 
 Стек: C# (.NET 10), Telegram Bot API, Docker.
@@ -80,16 +71,7 @@ Telegram-бот, который ведёт очередь в чате одним
 
 ---
 
-**10. hermes-vk-bot — VK-фасад для Hermes Agent**
-https://github.com/vladislavsaltanov/hermes-vk-bot
-
-Стек: Ruby 3.4, VK Long Poll API, SQLite, RSpec, Docker.
-
-Бот сообщества ВКонтакте для общения с Hermes Agent. Даёт меню с кнопками, несколько сессий диалога, очистку истории с подтверждением и индикатор «печатает». Работает как конечный автомат состояний: история и состояние пользователя хранятся в трёх таблицах SQLite и не теряются при перезапуске, сетевые сбои VK API обрабатываются повторными попытками. Доступ открыт только пользователям из белого списка. CI запускает тесты и линтер, деплой идёт после мержа в main.
-
----
-
-**11. LocalTranscribe — локальная расшифровка видео**
+**9. LocalTranscribe — локальная расшифровка видео**
 https://github.com/vladislavsaltanov/LocalTranscribe
 
 Стек: Python, GigaAM-v3, faster-whisper, pyannote, ffmpeg.
