@@ -1,78 +1,52 @@
-**1. ARIA — аудиоплеер для мероприятий**
-https://github.com/vladislavsaltanov/ARIA
+**[1. ARIA — аудиоплеер для мероприятий](https://github.com/vladislavsaltanov/ARIA)**
 
 Стек: C# (.NET 10, Avalonia UI), C (miniaudio), SQLite.
 
 Десктопный плеер для звукорежиссёров: кроссфейд, очередь, точки входа и выхода, сценарий шоу и аварийное глушение PANIC. Пульт открывается в браузере и работает по локальной сети, есть Android-клиент для мониторинга. Поддерживает WAV, FLAC, MP3 и OGG, собирается под Windows, macOS и Linux.
 
----
-
-**2. OpenVJ — нодовый VJ-движок для живого видео**
-https://github.com/vladislavsaltanov/OpenVJ
+**[2. OpenVJ — нодовый VJ-движок для живого видео](https://github.com/vladislavsaltanov/OpenVJ)**
 
 Стек: C# (.NET 10, Avalonia), D3D12, SkiaSharp, ONNX Runtime (DirectML), WASAPI, MIDI.
 
 Движок реального времени для VJ-сетов: источники и эффекты собираются в граф из нод на GPU, параметры можно менять звуком, MIDI или LFO. Есть сегментация человека нейросетью RVM, хромакей, две деки с кроссфейдером и запись в MP4. В движке 41 встроенный эффект и оператор, 17 типов сигнальных узлов и 8 банков сцен, есть MIDI Learn, Tap BPM и чистое окно вывода для OBS. Пока реализован только Windows MVP; macOS, Android-клиент и виртуальная камера не сделаны.
 
----
-
-**3. DoomCNN — агент для ViZDoom по пикселям (курсовая, две части)**
-https://github.com/vladislavsaltanov/DoomCNN-Defend_The_Center
-https://github.com/vladislavsaltanov/DoomCNN-Deathmatch
+**[3. DoomCNN — агент для ViZDoom по пикселям (курсовая, две части)](https://github.com/vladislavsaltanov/DoomCNN-Deathmatch)** · [первая часть](https://github.com/vladislavsaltanov/DoomCNN-Defend_The_Center)
 
 Стек: Python, PyTorch, ViZDoom, Stable-Baselines3, OpenCV.
 
 Агент для ViZDoom видит экран (четыре последних кадра) и строку состояния. Сначала он имитирует привилегированного учителя (behavior cloning, DAgger), затем дообучается через PPO. В первой части (defend_the_center) выходит на уровень учителя на незнакомой графике. Во второй (deathmatch против ботов) переносится на незнакомую карту MAP05: 4.12 фрага против 0.50 у базового варианта, застревания снижены с 18.6% до 0.5%.
 
----
-
-**4. QuizForum — открытый банк вопросов**
-https://github.com/vladislavsaltanov/QuizForum
+**[4. QuizForum — открытый банк вопросов](https://github.com/vladislavsaltanov/QuizForum)**
 
 Стек: Ruby on Rails, PostgreSQL, Hotwire, Docker.
 
 Сервис вопросов с дедлайнами: автор публикует вопрос со скрытым эталоном, остальные отвечают вслепую, а после дедлайна открываются эталон, попытки, вердикты и комментарии. Принимает текст, код и варианты ответа; текст оценивает OpenJev, код запускается в CodeRunner на восьми языках. Вопросы можно объединять в тесты, есть рейтинг, вход через Google и ежедневная подборка вопросов от Gemini.
 
----
-
-**5. ChatMap — карта слов Telegram-чата**
-https://github.com/vladislavsaltanov/ChatMap
+**[5. ChatMap — карта слов Telegram-чата](https://github.com/vladislavsaltanov/ChatMap)**
 
 Стек: TypeScript, Vite, Sigma.js (WebGL), Web Worker.
 
 Одностраничный инструмент: загружает JSON-экспорт Telegram-чата и строит карту слов. Размер узла зависит от частоты, рёбра показывают совместные употребления, цвет задаёт автор. Можно смотреть весь чат, одного участника или пересечения, менять период на полосе времени и сохранять карту в PNG. Всё считается в браузере, файл никуда не отправляется.
 
----
-
-**6. PunchUp — 2D рогалик-платформер**
-https://github.com/vladislavsaltanov/PunchUp
+**[6. PunchUp — 2D рогалик-платформер](https://github.com/vladislavsaltanov/PunchUp)**
 
 Стек: C#, Unity, FMOD.
 
 Пиксельный рогалик-платформер: енот Рикки поднимается по Башне через Лабораторию и Виварий, каждый забег генерируется заново. Предметы четырёх уровней редкости меняют стиль игры, на нечётных этажах открывается магазин, враги со временем становятся сильнее. У проекта были свои сайт, вики и телеграм-канал; над игрой работала команда из шести человек со второго и первого курсов.
 
----
-
-**7. Paages — заметки с деревом папок**
-https://github.com/vladislavsaltanov/Paages
+**[7. Paages — заметки с деревом папок](https://github.com/vladislavsaltanov/Paages)**
 
 Стек: C# (.NET 10), Blazor Server, EF Core + SQLite, Quill, MailKit. Лицензия AGPL-3.0.
 
 Заметки с иерархией папок вместо тегов: drag-and-drop, вкладки и хлебные крошки. Редактор форматирует markdown при вводе и вставке, а сырую разметку показывает при выделении; изменения сохраняются автоматически. Есть вход по JWT и cookie, Google OAuth, подтверждение почты, Personal Access Token и публикация заметки по ссылке для чтения без авторизации.
 
----
-
-**8. Queuer — живая очередь в Telegram**
-https://github.com/vladislavsaltanov/Queuer
+**[8. Queuer — живая очередь в Telegram](https://github.com/vladislavsaltanov/Queuer)**
 
 Стек: C# (.NET 10), Telegram Bot API, Docker.
 
 Telegram-бот, который ведёт очередь в чате одним редактируемым сообщением. Участники встают, выходят и меняются местами кнопками, админ открывает и продлевает очередь командами. Предложение обменяться местами приходит с кнопками Yes/No и сгорает через пять минут; очередь живёт три часа, за десять минут до конца бот спрашивает о продлении. Один процесс обслуживает несколько чатов, состояние хранится в JSON и переживает перезапуск.
 
----
-
-**9. LocalTranscribe — локальная расшифровка видео**
-https://github.com/vladislavsaltanov/LocalTranscribe
+**[9. LocalTranscribe — локальная расшифровка видео](https://github.com/vladislavsaltanov/LocalTranscribe)**
 
 Стек: Python, GigaAM-v3, faster-whisper, pyannote, ffmpeg.
 
