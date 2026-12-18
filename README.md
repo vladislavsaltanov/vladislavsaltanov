@@ -71,25 +71,7 @@ https://github.com/vladislavsaltanov/GraDule
 
 ---
 
-**9. EchoDownloader — скачивание музыки для плеера Echo**
-https://github.com/vladislavsaltanov/EchoDownloader
-
-Стек: Kotlin (JVM 17, модуль ext), Android-упаковка APK/.eapk.
-
-Расширение для музыкального плеера Echo: скачивает аудио из установленных музыкальных расширений (Spotify, Deezer, YouTube Music и других) в офлайн-библиотеку с метаданными. Загрузка идёт через HTTP range с возобновлением после обрыва и повторными попытками; теги пишутся напрямую в MP3 (ID3v2.4), FLAC и MP4/M4A, отдельно сохраняется .lrc с текстом. Шаблоны имён файлов настраиваются, временные файлы помечаются источником, чтобы потоки с разным битрейтом не смешивались.
-
----
-
-**10. ytbot — скачивание видео и аудио с YouTube в Telegram**
-https://github.com/vladislavsaltanov/ytbot
-
-Стек: Python, Pyrogram, yt-dlp, pydub.
-
-Telegram-бот для скачивания видео и аудио с YouTube по ссылке и из поиска. Выбирает разрешение видео, скачивает отдельные элементы плейлистов, конвертирует аудио, следит за размером файлов и свободным местом и завершает зависшие процессы ffmpeg. Есть чёрные списки, режим обслуживания, ротация cookies для снятия ограничений источника и статистика в SQLite.
-
----
-
-**11. Queuer — живая очередь в Telegram**                                                                                                                                                   
+**9. Queuer — живая очередь в Telegram**                                                                                                                                                   
 https://github.com/vladislavsaltanov/Queuer                                                                                                                                            
                                                                                                                                                                                         
 Стек: C# (.NET 10), Telegram Bot API, Docker, JSON-файл состояния.                                                                                                                     
@@ -98,7 +80,7 @@ https://github.com/vladislavsaltanov/Queuer
 
 ---
 
-**12. hermes-vk-bot — VK-фасад для Hermes Agent**                                                                                                                                           
+**10. hermes-vk-bot — VK-фасад для Hermes Agent**                                                                                                                                           
 https://github.com/vladislavsaltanov/hermes-vk-bot                                                                                                                                     
                                                                                                                                                                                         
 Стек: Ruby 3.4, VK Long Poll API 5.131, SQLite, RSpec + RuboCop, Docker, GHCR-деплой по SSH.                                                                                           
@@ -107,18 +89,9 @@ https://github.com/vladislavsaltanov/hermes-vk-bot
 
 ---
 
-**13. LocalTranscribe — локальная расшифровка видео**
+**11. LocalTranscribe — локальная расшифровка видео**
 https://github.com/vladislavsaltanov/LocalTranscribe
 
 Стек: Python, GigaAM-v3 (русский), faster-whisper large-v3 (английский), pyannote, ffmpeg.
 
 Локальная расшифровка видео в текст с таймкодами и разделением по спикерам на видеокарте NVIDIA, без облачных сервисов. Русский язык идёт через GigaAM-v3 по умолчанию, английский включается флагом --lang en на Whisper large-v3 через faster-whisper; число спикеров определяется автоматически или задаётся вручную. Запуск через run.bat после setup.bat, при первом запуске модели скачиваются на машину.
-
----
-
-**14. Bubble — рабочий чат с агентами (этап проектирования)**
-https://github.com/vladislavsaltanov/Bubble
-
-Стек запланирован по ADR-0001: TypeScript-монолит (Next.js, Socket.IO, Drizzle, SQLite).
-
-Веб-чат, привязанный к папке проекта: каналы с людьми и многими агентами pi в одной комнате, агенты работают с файлами и GitHub и отчитываются в тредах. В репозитории пока спецификации, дизайн интерфейса и статичный мокап канала; кода приложения ещё нет.
